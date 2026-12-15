@@ -1,0 +1,10 @@
+{
+  "version": "2026.12.15-0043",
+  "updatedAt": "2026-12-15T00:43:59.420Z",
+  "note": "Pacote inicial OTA v2.0.4: 125 efeitos de Nucleos calibrados in-game + 36 presets BiS PvE/PvP",
+  "counts": {
+    "skillCoreEffects": 125,
+    "skillCoresCatalog": 218,
+    "bisPresets": 36
+  }
+}
