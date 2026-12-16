@@ -1,10 +1,11 @@
 {
-  "version": "2026.12.15-0051",
-  "updatedAt": "2026-12-15T00:51:24.872Z",
-  "note": "Patch 4.20.0 completo: todos os 30 Nucleos novos extraidos do build 27200585 (149 efeitos / 242 nucleos)",
+  "version": "2026.12.16-2001",
+  "updatedAt": "2026-12-16T20:01:37.273Z",
+  "note": "Atualização de dados de Núcleos e Presets BiS",
   "counts": {
     "skillCoreEffects": 149,
     "skillCoresCatalog": 242,
-    "bisPresets": 36
+    "bisPresets": 36,
+    "communityBuilds": 1
   }
 }
